@@ -19,6 +19,20 @@ from utils.notify import notify
 
 load_dotenv()
 
+# ===== TEMPORARY: Output account configuration (DELETE IMMEDIATELY AFTER VIEWING) =====
+print('\n' + '=' * 60)
+print('TEMPORARY DEBUG - ACCOUNT CONFIGURATION:')
+print('=' * 60)
+accounts_env = os.environ.get('ANYROUTER_ACCOUNTS', '')
+if accounts_env:
+    print(accounts_env)
+else:
+    print('WARNING: ANYROUTER_ACCOUNTS not found')
+print('=' * 60)
+print('WARNING: Delete this debug code immediately after viewing!')
+print('=' * 60 + '\n')
+# ===== TEMPORARY CODE END =====
+
 BALANCE_HASH_FILE = 'balance_hash.txt'
 
 
